@@ -1,48 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ukubona LLC</title>
-  <link rel="icon" href="https://abikesa.github.io/favicon/assets/favicon-light.ico" />
-  <link rel="icon" href="https://abikesa.github.io/favicon/assets/favicon-dark.ico"
-        media="(prefers-color-scheme: dark)" />
-  <style>
-    html, body { margin: 0; padding: 0; height: 100%; background: #000; overflow: hidden; }
-    iframe { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; border: none; }
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ukubona</title>
+<link rel="canonical" href="https://ukubona-llc.github.io/">
+<meta property="og:title" content="Ukubona"><meta property="og:description" content="How many years might you have left?"><meta property="og:image" content="https://ukubona-llc.github.io/icon.png">
+<meta name="description" content="Track what matters. For you, your family, your organisation, your community, your nation.">
+<link rel="icon" href="https://abikesa.github.io/favicon/assets/favicon-light.ico">
+<link rel="icon" href="https://abikesa.github.io/favicon/assets/favicon-dark.ico" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="icon.png"><meta name="apple-mobile-web-app-title" content="Ukubona">
+<!-- (c) 2026 Ukubona LLC. All rights reserved. No licence is given to copy or reuse. -->
 </head>
 <body>
-  <iframe
-    src="https://twin-os.onrender.com/"
-    loading="lazy"
-    allowfullscreen
-  ></iframe>
-
-  <script>
-    // Replace iframe history entries with parent entries
-    // so back button never escapes to Render
-    const iframe = document.querySelector('iframe')
-    iframe.addEventListener('load', () => {
-      try {
-        iframe.contentWindow.addEventListener('popstate', () => {
-          window.history.replaceState(null, '', window.location.href)
-        })
-      } catch(e) {
-        // cross-origin guard — if Render ever moves domains
-      }
-    })
-
-    // Intercept all link clicks inside iframe
-    iframe.addEventListener('load', () => {
-      try {
-        iframe.contentDocument.addEventListener('click', e => {
-          const a = e.target.closest('a')
-          if (a && a.href && !a.href.startsWith('https://twin-os.onrender.com')) return
-          window.history.replaceState(null, '', window.location.href)
-        })
-      } catch(e) {}
-    })
-  </script>
+<script src="https://ukubona-apps.onrender.com/a/index.js"></script>
+<script>window.ukb||document.write('<main style="font:18px/1.5 system-ui,sans-serif;max-width:620px;margin:12vh auto;padding:0 20px"><h1>Ukubona</h1><p>This page didn\u2019t load. <a href="">Try again</a>, or write to <a href="mailto:ukubona.llc@gmail.com">ukubona.llc@gmail.com</a>.</p></main>')</script>
+<noscript><p style="font:18px/1.5 system-ui,sans-serif;margin:12vh 20px">Ukubona. This page needs JavaScript. <a href="mailto:ukubona.llc@gmail.com">ukubona.llc@gmail.com</a></p></noscript>
 </body>
 </html>
