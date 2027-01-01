@@ -37,6 +37,7 @@
 
 ## Uganda
 
+- [Whose door?](https://ukubona-llc.github.io/door/): For social workers and planners. A person misses a milestone (a record of birth, school, work). How many others nearby missed it too decides who should act: the family, a group, the agencies, the village or the budget. 146 districts and cities of Uganda, census 2024. The rule is our own and untested.
 - [Uganda, 146 ways](https://ukubona-llc.github.io/uganda/): Every district and city in Uganda, from the 2024 census. See what each one lacks, give out ten coins, see what your budget leaves out, and find out where the public money went. No invented numbers.
 - [Hunger: which sign moves the money?](https://ukubona-llc.github.io/hunger/): Hunger shows itself seven times before a child dies. Pick the sign that should release the money, and see what Uganda did in 2026.
 - [One census number that needs a second look](https://ukubona-llc.github.io/buliisa/): In one district, the 2024 census records more than ten times as many people with thoughts of ending their life, for its size, as any other. An open question to the Uganda Bureau of Statistics, with the evidence.
