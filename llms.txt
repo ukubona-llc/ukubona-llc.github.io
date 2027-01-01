@@ -25,6 +25,7 @@
 - [Ten thousand people. Find the two.](https://ukubona-llc.github.io/dye/): Two of these people will react badly to the dye in a scan. Nobody can tell which two. So ask a different question.
 - [Both are 87. Both walked the same today.](https://ukubona-llc.github.io/usual/): Give any AI his age and today’s speed, and it can only answer from other people. Let his own year in, and the answer changes.
 - [Can her hand wait till Uganda?](https://ukubona-llc.github.io/fence/): A ten-year-old catches her hand on a picket fence, three weeks before the flight home. No insurance. First find the clock, then the door.
+- [You see yourself, and everyone below you](https://ukubona-llc.github.io/staff/): Staff records for an office or a ministry. Access follows who reports to whom. Each person is compared with the average around them, and only gaps bigger than luck are raised, as a conversation. Made-up ministry, made-up people.
 - [Avodah: can your business run without you?](https://ukubona-llc.github.io/avodah/): You leave for three months, and your phone is off. Who pays the staff? Eight questions about your own business.
 - [A good school. The bank says no.](https://ukubona-llc.github.io/schools/): Two hundred invented schools in Uganda. Choose one, say what it needs money for, and see which paper opens the door.
 - [Teaching jobs in every district, a demo](https://ukubona-llc.github.io/teachers/): A demo: see every open teaching job in Uganda on one map, and apply from a phone. The jobs are invented.
