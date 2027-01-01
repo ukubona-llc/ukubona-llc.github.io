@@ -1,0 +1,52 @@
+# Ukubona
+
+> A small company that works on health in Uganda, and on the numbers nobody has counted. These are its public pages. Most need JavaScript to run, so what each one does is written here.
+
+## Grants, in full as plain text
+
+- [Grants for health in Uganda](https://ukubona-llc.github.io/ucu/llms.txt): which are open, who can lead, when they’re due, and which project could go to which funder
+- [Live US notices](https://ukubona-ears.ukubona.workers.dev/grants.txt): read from Grants.gov through the day
+
+## Real, and under way
+
+- [Ukubona](https://ukubona-llc.github.io/): Track what matters. For you, your family, your organisation, your community, your nation.
+- [Uganda’s loss landscape](https://ukubona-llc.github.io/loss/): One map of Uganda, 56 things at stake. Red where the loss is greatest, violet where it is least, grey where nobody has counted. Free to use, with every source shown.
+- [It’s 2am. Which hospital?](https://ukubona-llc.github.io/hospitals/): Every registered hospital, health centre and clinic in Uganda, free. What the Ministry counts is here. What nobody counts, the front door, we’re starting to collect.
+- [Eyes and ears: noise and air, place by place](https://ukubona-llc.github.io/ears/): Bad air or too much noise? Say what it is and where. Air reports go up straight away, on a public record anyone can read.
+- [Uganda has the question. What do you have?](https://ukubona-llc.github.io/together/): Five real health questions from Uganda, each with half of what it needs. Looking for partners in Uganda, America, China and beyond.
+
+## Made-up people or places, to show an idea
+
+- [Everyone was there except the router](https://ukubona-llc.github.io/frontdesk/): Every expert was in the building. Nobody asked the first question. Sit at the desk of an invented hospital and see if you can do better.
+- [Twenty-four thousand patients. Ten phone calls.](https://ukubona-llc.github.io/clinics/): What if a region’s clinic records helped a nurse decide whom to call this morning? The records stay put. Only a few dozen numbers travel.
+- [The year after](https://ukubona-llc.github.io/after/): A health programme ends. Then what? Follow twenty invented clients for a year: who is slipping, who to call, what to say, and whether it helped.
+- [Eight clinics, six vans, one day](https://ukubona-llc.github.io/coldchain/): A day in the life of eight clinics across Uganda, and the six vans that keep their vaccines and insulin cold.
+- [Same number. Two different women.](https://ukubona-llc.github.io/kidney/): One kidney test says 44. Is it the kidneys, or the day? Add a second ruler, the urine, and watch two invented patients come apart.
+- [Ten thousand people. Find the two.](https://ukubona-llc.github.io/dye/): Two of these people will react badly to the dye in a scan. Nobody can tell which two. So ask a different question.
+- [Both are 87. Both walked the same today.](https://ukubona-llc.github.io/usual/): Give any AI his age and today’s speed, and it can only answer from other people. Let his own year in, and the answer changes.
+- [Can her hand wait till Uganda?](https://ukubona-llc.github.io/fence/): A ten-year-old catches her hand on a picket fence, three weeks before the flight home. No insurance. First find the clock, then the door.
+- [Avodah: can your business run without you?](https://ukubona-llc.github.io/avodah/): You leave for three months, and your phone is off. Who pays the staff? Eight questions about your own business.
+- [A good school. The bank says no.](https://ukubona-llc.github.io/schools/): Two hundred invented schools in Uganda. Choose one, say what it needs money for, and see which paper opens the door.
+- [Teaching jobs in every district, a demo](https://ukubona-llc.github.io/teachers/): A demo: see every open teaching job in Uganda on one map, and apply from a phone. The jobs are invented.
+
+## Try it on yourself
+
+- [How many years might you get back?](https://ukubona-llc.github.io/back/): Smoking, blood pressure, weight, sugar, kidneys, walking: what each takes, and what changing it gives back.
+- [Will you still do it by yourself?](https://ukubona-llc.github.io/power/): Six things of daily life to keep doing by yourself, and the power behind them. A chair and a phone are enough to measure it.
+- [How many years might you get back?](https://ukubona-llc.github.io/quit/): If you smoke: what people your age got back, on average, by stopping.
+
+## Uganda
+
+- [Uganda, 146 ways](https://ukubona-llc.github.io/uganda/): Every district and city in Uganda, from the 2024 census. See what each one lacks, give out ten coins, see what your budget leaves out, and find out where the public money went. No invented numbers.
+- [Hunger: which sign moves the money?](https://ukubona-llc.github.io/hunger/): Hunger shows itself seven times before a child dies. Pick the sign that should release the money, and see what Uganda did in 2026.
+- [One census number that needs a second look](https://ukubona-llc.github.io/buliisa/): In one district, the 2024 census records more than ten times as many people with thoughts of ending their life, for its size, as any other. An open question to the Uganda Bureau of Statistics, with the evidence.
+- [One letter. One child. One country.](https://ukubona-llc.github.io/letter/): Follow a single letter of DNA from a protein to a child to a country, and to the decision about where to look first.
+
+## How we think, and who we are
+
+- [How we think](https://ukubona-llc.github.io/think/): One problem, five sizes: me, family, organisation, community, nation.
+- [The note that isn’t there](https://ukubona-llc.github.io/essay/): On seeing what’s missing: in a chord, a clinic register, and a country.
+- [Internships](https://ukubona-llc.github.io/internships/): Bring a question you care about. Leave with a paper anyone can read.
+- [Who owns your record? - Ukubona](https://ukubona-llc.github.io/owned/): Your life's record is scattered across other people's machines. We bring it home. Then you decide what goes out, and who works on it.
+- [Projects: real, and under way](https://ukubona-llc.github.io/projects/): What Ukubona is building for real: every hospital in Uganda and its front door, the air and the noise, partners for five health questions, and how many years you might have left.
+- [What we build](https://ukubona-llc.github.io/demos/): Try everything Ukubona has built: for you, your family, your business and your area. No sign-up.
